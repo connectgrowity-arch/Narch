@@ -9,8 +9,8 @@
     "hours": "Mon to Sat: 9:30 AM - 6:00 PM",
     "address": "Opposite Victory Hospital, Near Matha Theatre, Sulthan Bathery, Wayanad, Kerala - 673592",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Victory+Hospital+Sulthan+Bathery+Wayanad",
-    "instagram": "https://www.instagram.com/narchbuilders/",
-    "facebook": "https://www.facebook.com/profile.php?id=61596903681183",
+    "instagram": "https://www.instagram.com/narch_builders/",
+    "facebook": "https://www.facebook.com/profile.php?id=61598120345490",
     "gaId": ""
   },
   "services": [
@@ -196,5 +196,5 @@
     "monsoonReady": true,
     "officeLocation": "Opposite Victory Hospital, Near Matha Theatre, Sulthan Bathery, Wayanad"
   },
-  "version": 8
+  "version": 10
 }
